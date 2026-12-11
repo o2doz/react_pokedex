@@ -1,75 +1,57 @@
-# React + TypeScript + Vite
+# React Pokédex
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A small Pokédex web app built with React, TypeScript, and Vite.
 
-Currently, two official plugins are available:
+## What you need first
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Install [Node.js](https://nodejs.org/) (choose the **LTS** version). Node includes `npm`, the tool used to install and run this project.
 
-## React Compiler
+To check that it is installed, open a terminal and run:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```bash
+node --version
+npm --version
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+Both commands should print a version number.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## Run the project on your computer
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+1. Open a terminal in the project folder:
 
-```
+   ```bash
+   cd react_pokedex
+   ```
+
+   If you gave the folder a different name, use that name instead.
+
+2. Install the project's dependencies. You only need to do this after cloning the project, or when dependencies change:
+
+   ```bash
+   npm install
+   ```
+
+3. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+4. The terminal will display a local address similar to this:
+
+   ```text
+   http://localhost:5173/
+   ```
+
+   Open that address in your web browser. The page will automatically refresh when you save changes to the code.
+
+5. To stop the server, return to the terminal and press `Ctrl` + `C`.
+
+## Other useful commands
+
+| Command | What it does |
+| --- | --- |
+| `npm run dev` | Starts the app for development. |
+| `npm run build` | Creates an optimized production version in the `dist` folder. |
+| `npm run preview` | Lets you view the production build locally (run `npm run build` first). |
+| `npm run lint` | Checks the code for common problems. |
