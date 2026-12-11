@@ -1,16 +1,18 @@
+import { useState } from "react"
+
 function Card(
     {name, age}: {name: string, age: number}
 ) {
-
-    function greetings() {
-        console.log('Bienvenue ' + name)
+    const [count, setCount] = useState(0)    
+    
+    function counter() {
+        setCount(count + 1)
     }
 
     return (
         <div>
-            <p>salut {name}</p>
-            <p>Tu as {age}</p>
-            <button onClick={greetings} >bienvenue</button>
+            <p> Compteur: {count}</p>
+            <button onClick={counter} >+1</button>
         </div>
     )
 }

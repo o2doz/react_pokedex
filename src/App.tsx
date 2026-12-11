@@ -1,4 +1,4 @@
-import Card from "./Card"
+import PokemonCard from "./Pokemon"
 
 function App() {
   const app_name = "Pokedex"
@@ -7,9 +7,11 @@ function App() {
     <div>
       <h1>{app_name}</h1>
       <p>Un pokedex fait avec react</p>
-      
-      <Card  name="Moha" age={22}/>
-      <Card  name="widdy" age={20}/>
+      <PokemonCard name="pikachu"/>
+      <PokemonCard name="tortipouss"/>
+      <PokemonCard name="salameche"/>
+      <PokemonCard name="tortank"/>
+      <PokemonCard name="mewtwo"/>     
     </div>
   )
 }
